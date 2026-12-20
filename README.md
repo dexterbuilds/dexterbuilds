@@ -1,11 +1,1 @@
-# Hey, I’m Kirtiraj 👋
-
-Somehow, my side projects end up with speaking roles.
-
-<img src="./wave.svg" width="100%" alt="" />
-
-- **[Speakify](https://github.com/mrkirthi-24/Speakify)** reads web pages aloud. Now all 47 tabs can ask why I opened them.
-- **[Voice Avatar](https://github.com/mrkirthi-24/voice-ai-server)** talks back in real time. [Here’s the face](https://github.com/mrkirthi-24/voice-ai-frontend) that goes with the voice.
-- **[MindFrame Studio](https://github.com/mrkirthi-24/mindframe-studio)** writes, voices, and animates short films. GitHub Actions got a job in showbiz.
-
-[Find me on X](https://x.com/kirtirajjain) · [LinkedIn, where I use my indoor voice](https://www.linkedin.com/in/kirtiraj-jain/)
+I’m Kirtiraj, an applied AI engineer who makes computers talk and then spends hours teaching them when to shut up. I build real-time voice agents, wire language models into existing software tools, and write tests for conversations that refuse to follow the script. My stack runs from Python and FastAPI to React, with occasional trips into audio sample rates because somebody has to make this work on 2G. I like problems that sound impossible until you split them into smaller, equally suspicious problems. My favorite debugging tool is a recording of myself saying “hello” seventeen times with steadily declining confidence.
