@@ -1,9 +1,9 @@
-# Kirtiraj Jain
+# “You can’t build that.”
 
-I build real-time voice agents at [Eligere](https://eligere.ai).
+Great. Now I have weekend plans.
 
 <img src="./wave.svg" width="100%" alt="" />
 
-**Projects** · [Voice Avatar](https://github.com/mrkirthi-24/voice-ai-server) · [MindFrame Studio](https://github.com/mrkirthi-24/mindframe-studio) · [Speakify](https://github.com/mrkirthi-24/Speakify)
+**Previous weekends** · [Voice Avatar](https://github.com/mrkirthi-24/voice-ai-server) · [MindFrame Studio](https://github.com/mrkirthi-24/mindframe-studio) · [Speakify](https://github.com/mrkirthi-24/Speakify)
 
 [LinkedIn](https://www.linkedin.com/in/kirtiraj-jain/) · [X](https://x.com/mrkirthi_24)
